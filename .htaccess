@@ -17,6 +17,10 @@ AddDefaultCharset utf-8
   # sunucu yönlendirmesi YAPILMAZ: CDN tek dilin yönlendirmesini herkese dağıtabilir.
   # Yönlendirmeyi kok.php yapar (CDN önbelleğine alınmayan 301 + Google doğrulama robotu istisnası)
   RewriteRule ^$ /kok.php [L]
+
+  # İlk sürümdeki katalog adresleri (Google bunları taradı) → La Turca Trade sürümleri
+  RewriteRule ^catalogs/star-termos-catalogo-2025\.pdf$ /catalogs/star-termos-catalogo-2025-en.pdf [L,R=301]
+  RewriteRule ^catalogs/gastroplast-catalogo\.pdf$ /catalogs/gastroplast-catalogo-en.pdf [L,R=301]
 </IfModule>
 
 ErrorDocument 404 /404.html
